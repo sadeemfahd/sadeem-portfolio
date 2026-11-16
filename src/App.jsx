@@ -1,3 +1,5 @@
+
+import { useState } from 'react'
 import './App.css'
 
 import kfupmLogo from './assets/kfupm-logo.webp'
@@ -7,6 +9,57 @@ import ise291Achievement from './assets/achievement-ise291.jpeg'
 import successStoryAchievement from './assets/achievement-success-story.jpeg'
 import consultingAchievement from './assets/achievement-consulting.jpeg'
 import teamDesignAchievement from './assets/achievement-team-design.jpeg'
+
+function DashboardCarousel({ images }) {
+  const [activeIndex, setActiveIndex] = useState(0)
+  const current = images[activeIndex]
+  const move = (step) => setActiveIndex((index) => (index + step + images.length) % images.length)
+
+  return (
+    <div className="dashboard-carousel" style={{ width: '100%', minWidth: 0 }}>
+      <div style={{ position: 'relative', width: '100%', overflow: 'hidden', background: '#111' }}>
+        <img
+          src={current.src}
+          alt={current.alt}
+          loading="lazy"
+          style={{ display: 'block', width: '100%', height: 'auto', maxHeight: 520, objectFit: 'contain' }}
+        />
+        <button
+          type="button"
+          onClick={() => move(-1)}
+          aria-label="Previous dashboard"
+          style={{ position: 'absolute', left: 10, top: '50%', transform: 'translateY(-50%)', cursor: 'pointer', border: '1px solid #aaa', borderRadius: '50%', background: 'rgba(0,0,0,.8)', color: '#fff', width: 40, height: 40, fontSize: 22 }}
+        >
+          ‹
+        </button>
+        <button
+          type="button"
+          onClick={() => move(1)}
+          aria-label="Next dashboard"
+          style={{ position: 'absolute', right: 10, top: '50%', transform: 'translateY(-50%)', cursor: 'pointer', border: '1px solid #aaa', borderRadius: '50%', background: 'rgba(0,0,0,.8)', color: '#fff', width: 40, height: 40, fontSize: 22 }}
+        >
+          ›
+        </button>
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, padding: '12px 2px', fontSize: 12, letterSpacing: '0.06em' }}>
+        <span>{current.label}</span>
+        <span>{String(activeIndex + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}</span>
+      </div>
+      <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginBottom: 14 }}>
+        {images.map((item, index) => (
+          <button
+            key={item.src}
+            type="button"
+            onClick={() => setActiveIndex(index)}
+            aria-label={`Show dashboard ${index + 1}`}
+            aria-pressed={index === activeIndex}
+            style={{ width: index === activeIndex ? 24 : 9, height: 9, padding: 0, border: 0, borderRadius: 10, background: index === activeIndex ? '#777' : '#bbb', cursor: 'pointer' }}
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
 
 function App() {
   return (
@@ -298,7 +351,6 @@ function App() {
             </div>
           </div>
 
-
           {/* =====================================================
               VR HOUSE PROJECTS
           ===================================================== */}
@@ -356,7 +408,6 @@ function App() {
                 </div>
               </article>
 
-
               {/* PROJECT 02 */}
               <article className="experience-project experience-project-return">
                 <div className="experience-project-top">
@@ -404,7 +455,6 @@ function App() {
                       Your browser does not support video playback.
                     </video>
                   </div>
-
 
                   <div className="experience-video-card">
                     <div className="video-label">
@@ -470,7 +520,6 @@ function App() {
           </p>
         </div>
 
-
         {/* =====================================================
             PROJECT 01 — SENIOR PROJECT
         ===================================================== */}
@@ -531,7 +580,6 @@ function App() {
               </div>
             </div>
 
-
             <div className="project-visual senior-video-visual">
               <div className="visual-top">
                 <span>PROJECT DEMO</span>
@@ -579,7 +627,6 @@ function App() {
           </div>
         </article>
 
-
         {/* =====================================================
             PROJECT 02 — CLOUD
         ===================================================== */}
@@ -623,7 +670,6 @@ function App() {
                 <span>CI/CD</span>
               </div>
             </div>
-
 
             <div className="project-visual cloud-visual">
               <div className="visual-top">
@@ -760,7 +806,6 @@ function App() {
               </div>
             </div>
 
-
             <div className="project-visual summrah-visual">
               <div className="visual-top">
                 <span>WEB EXPERIENCE</span>
@@ -894,7 +939,6 @@ function App() {
               </div>
             </div>
 
-
             <div className="project-visual ml-visual">
               <div className="visual-top">
                 <span>MODEL PERFORMANCE</span>
@@ -994,7 +1038,6 @@ function App() {
           </div>
         </article>
 
-
         {/* =====================================================
             PROJECT 05 — CONSORTIA
         ===================================================== */}
@@ -1047,7 +1090,6 @@ function App() {
                 <span>UI / UX</span>
               </div>
             </div>
-
 
             <div className="project-visual consortia-visual">
               <div className="visual-top">
@@ -1223,7 +1265,6 @@ function App() {
               </div>
             </div>
 
-
             <div className="project-visual dental-visual">
               <div className="visual-top">
                 <span>PROJECT PLAN</span>
@@ -1348,6 +1389,244 @@ function App() {
           </div>
         </article>
 
+
+        {/* =====================================================
+            PROJECT 07 — POWER BI
+        ===================================================== */}
+        <article className="project-card" id="powerbi-project">
+          <div className="project-top">
+            <span className="big-index">07</span>
+
+            <div className="project-meta">
+              <span>DATA ANALYTICS</span>
+              <span>2026</span>
+            </div>
+          </div>
+
+          <div className="project-layout">
+            <div className="project-content">
+              <p className="micro-label">
+                BUSINESS INTELLIGENCE · POWER BI
+              </p>
+
+              <h3>
+                Supply Chain
+                <br />
+                Analytics Dashboard.
+              </h3>
+
+              <p className="project-description">
+                Developed a Power BI dashboard to analyze supply
+                chain performance, including revenue, costs,
+                product categories, transportation modes,
+                suppliers, and operational efficiency.
+              </p>
+
+              <div className="project-facts">
+                <div>
+                  <span>01</span>
+                  <p>Revenue, cost, and quantity KPIs</p>
+                </div>
+
+                <div>
+                  <span>02</span>
+                  <p>Supplier, product, and logistics analysis</p>
+                </div>
+
+                <div>
+                  <span>03</span>
+                  <p>Interactive filters and location insights</p>
+                </div>
+              </div>
+
+              <div className="tag-list project-tags">
+                <span>POWER BI</span>
+                <span>DATA ANALYTICS</span>
+                <span>DATA VISUALIZATION</span>
+                <span>SUPPLY CHAIN</span>
+                <span>BUSINESS INTELLIGENCE</span>
+              </div>
+            </div>
+
+            <div className="project-visual">
+              <div className="visual-top">
+                <span>SUPPLY CHAIN DASHBOARD</span>
+                <span>07 / POWER BI</span>
+              </div>
+
+              <img
+                src="/projects/ powerbi/dashboard-1.jpeg"
+                alt="Power BI Supply Chain Dashboard"
+                loading="lazy"
+                style={{
+                  width: '100%',
+                  height: 'auto',
+                  display: 'block'
+                }}
+              />
+
+              <div className="video-shell">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster="/projects/ powerbi/dashboard-1.jpeg"
+                  style={{
+                    width: '100%',
+                    display: 'block'
+                  }}
+                >
+                  <source
+                    src="/projects/ powerbi/powerbi-demo.mp4"
+                    type="video/mp4"
+                  />
+                  Your browser does not support video playback.
+                </video>
+              </div>
+
+              <div className="visual-caption">
+                <div>
+                  <span>PLATFORM</span>
+                  <strong>Power BI</strong>
+                </div>
+
+                <div>
+                  <span>FOCUS</span>
+                  <strong>Supply Chain</strong>
+                </div>
+
+                <div>
+                  <span>TYPE</span>
+                  <strong>Dashboard</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="project-footer">
+            <span>DATA · LOGISTICS · ANALYTICS</span>
+            <span>POWER BI PROJECT</span>
+          </div>
+        </article>
+
+
+        {/* =====================================================
+            PROJECT 08 — TABLEAU
+        ===================================================== */}
+        <article className="project-card" id="tableau-project">
+          <div className="project-top">
+            <span className="big-index">08</span>
+
+            <div className="project-meta">
+              <span>BUSINESS INTELLIGENCE</span>
+              <span>2026</span>
+            </div>
+          </div>
+
+          <div className="project-layout">
+            <div className="project-content">
+              <p className="micro-label">
+                DATA ANALYTICS · TABLEAU
+              </p>
+
+              <h3>
+                Global Superstore
+                <br />
+                Analytics.
+              </h3>
+
+              <p className="project-description">
+                Designed three Tableau dashboards to explore
+                sales performance, profitability, regional trends,
+                order distribution, and customer purchasing patterns
+                using data visualization.
+              </p>
+
+              <div className="project-facts">
+                <div>
+                  <span>01</span>
+                  <p>Sales Overview — revenue and trends</p>
+                </div>
+
+                <div>
+                  <span>02</span>
+                  <p>Profit Analysis — category profitability</p>
+                </div>
+
+                <div>
+                  <span>03</span>
+                  <p>Orders &amp; Customer Insights</p>
+                </div>
+              </div>
+
+              <div className="tag-list project-tags">
+                <span>TABLEAU</span>
+                <span>DATA VISUALIZATION</span>
+                <span>SALES ANALYTICS</span>
+                <span>PROFIT ANALYSIS</span>
+                <span>BUSINESS INTELLIGENCE</span>
+              </div>
+            </div>
+
+            <div className="project-visual">
+              <div className="visual-top">
+                <span>GLOBAL SUPERSTORE DASHBOARDS</span>
+                <span>08 / TABLEAU</span>
+              </div>
+
+              <DashboardCarousel
+                images={[
+                  { src: '/projects/tableau/dashboard-1.jpeg', alt: 'Tableau Sales Overview Dashboard', label: 'SALES OVERVIEW' },
+                  { src: '/projects/tableau/dashboard-2.jpeg', alt: 'Tableau Profit Analysis Dashboard', label: 'PROFIT ANALYSIS' },
+                  { src: '/projects/tableau/dashboard-3.jpeg', alt: 'Tableau Orders and Customer Insights Dashboard', label: 'ORDERS & CUSTOMER INSIGHTS' },
+                ]}
+              />
+
+              <div className="video-shell">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster="/projects/tableau/dashboard-1.jpeg"
+                  style={{
+                    width: '100%',
+                    display: 'block'
+                  }}
+                >
+                  <source
+                    src="/projects/tableau/tableau-demo.mp4"
+                    type="video/mp4"
+                  />
+                  Your browser does not support video playback.
+                </video>
+              </div>
+
+              <div className="visual-caption">
+                <div>
+                  <span>DASHBOARDS</span>
+                  <strong>3 Views</strong>
+                </div>
+
+                <div>
+                  <span>PLATFORM</span>
+                  <strong>Tableau</strong>
+                </div>
+
+                <div>
+                  <span>FOCUS</span>
+                  <strong>Sales &amp; Profit</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="project-footer">
+            <span>SALES · PROFIT · CUSTOMER INSIGHTS</span>
+            <span>TABLEAU PROJECT</span>
+          </div>
+        </article>
+
+
         <div className="projects-end">
           <span>SELECTED PROJECTS</span>
           <span>
@@ -1355,7 +1634,6 @@ function App() {
           </span>
         </div>
       </section>
-
 
       {/* =========================================================
           SKILLS
@@ -1381,7 +1659,8 @@ function App() {
           <p className="section-intro">
             Technologies and tools I have worked with across
             software development, cloud applications, mobile
-            development, and immersive VR experiences.
+            development, data analytics, business intelligence,
+            and immersive VR experiences.
           </p>
         </div>
 
@@ -1404,7 +1683,6 @@ function App() {
             </div>
           </article>
 
-
           <article className="skill-card">
             <div className="skill-top">
               <span>02</span>
@@ -1425,7 +1703,6 @@ function App() {
             </div>
           </article>
 
-
           <article className="skill-card">
             <div className="skill-top">
               <span>03</span>
@@ -1443,7 +1720,6 @@ function App() {
               <span>Dart</span>
             </div>
           </article>
-
 
           <article className="skill-card">
             <div className="skill-top">
@@ -1467,7 +1743,6 @@ function App() {
             </div>
           </article>
 
-
           <article className="skill-card">
             <div className="skill-top">
               <span>05</span>
@@ -1483,7 +1758,6 @@ function App() {
               <span>C#</span>
             </div>
           </article>
-
 
           <article className="skill-card">
             <div className="skill-top">
@@ -1505,6 +1779,29 @@ function App() {
             </div>
           </article>
 
+          {/* NEW SKILL — DATA ANALYTICS */}
+          <article className="skill-card">
+            <div className="skill-top">
+              <span>07</span>
+              <small>ANALYTICS</small>
+            </div>
+
+            <h3>
+              Data Analytics
+              <br />
+              &amp; BI
+            </h3>
+
+            <div className="skill-list">
+              <span>Power BI</span>
+              <span>Tableau</span>
+              <span>Data Visualization</span>
+              <span>Business Intelligence</span>
+              <span>Dashboard Development</span>
+              <span>Data Analysis</span>
+            </div>
+          </article>
+
         </div>
 
         <div className="marquee skills-marquee">
@@ -1516,6 +1813,8 @@ function App() {
             <span>GOOGLE CLOUD</span><i>✦</i>
             <span>JAVASCRIPT</span><i>✦</i>
             <span>DOCKER</span><i>✦</i>
+            <span>POWER BI</span><i>✦</i>
+            <span>TABLEAU</span><i>✦</i>
 
             <span>PYTHON</span><i>✦</i>
             <span>UNITY</span><i>✦</i>
@@ -1524,6 +1823,8 @@ function App() {
             <span>GOOGLE CLOUD</span><i>✦</i>
             <span>JAVASCRIPT</span><i>✦</i>
             <span>DOCKER</span><i>✦</i>
+            <span>POWER BI</span><i>✦</i>
+            <span>TABLEAU</span><i>✦</i>
           </div>
         </div>
       </section>
@@ -1559,7 +1860,6 @@ function App() {
             and professional growth.
           </p>
         </div>
-
 
         <article className="achievement-card">
           <div className="achievement-content">
@@ -1612,7 +1912,6 @@ function App() {
           </div>
         </article>
 
-
         <article className="achievement-card">
           <div className="achievement-content">
             <div className="achievement-meta">
@@ -1664,7 +1963,6 @@ function App() {
           </div>
         </article>
 
-
         <article className="achievement-card">
           <div className="achievement-content">
             <div className="achievement-meta">
@@ -1709,7 +2007,6 @@ function App() {
           </div>
         </article>
 
-
         <article className="achievement-card">
           <div className="achievement-content">
             <div className="achievement-meta">
@@ -1753,7 +2050,6 @@ function App() {
             />
           </div>
         </article>
-
 
         <article className="achievement-card">
           <div className="achievement-content">
@@ -1851,7 +2147,6 @@ function App() {
                 <i>↗</i>
               </a>
 
-
               <a
                 href="https://www.linkedin.com/in/sadeem-alotaibi-0b48092b5"
                 target="_blank"
@@ -1869,7 +2164,6 @@ function App() {
 
                 <i>↗</i>
               </a>
-
 
               <a
                 href="https://github.com/sadeemfahd"
@@ -1917,3 +2211,8 @@ function App() {
 }
 
 export default App
+
+
+
+        
+
