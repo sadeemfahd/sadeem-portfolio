@@ -82,7 +82,7 @@ function App() {
 
         <a
           className="resume-nav"
-          href="/Sadeem-Alotaibi-Resume.pdf"
+          href="/Sadeem-Alotaibi-Resume-7.pdf"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -113,8 +113,8 @@ function App() {
           </p>
 
           <p className="description">
-            Building interactive experiences, cloud applications,
-            and user-centered software solutions.
+            Building software solutions through artificial intelligence,
+            data analytics, cloud computing, and automation.
           </p>
 
           <div className="home-buttons">
@@ -123,7 +123,7 @@ function App() {
             </a>
 
             <a
-              href="/Sadeem-Alotaibi-Resume.pdf"
+              href="/Sadeem-Alotaibi-Resume-7.pdf"
               className="secondary-button"
               target="_blank"
               rel="noopener noreferrer"
@@ -134,10 +134,11 @@ function App() {
         </div>
 
         <div className="home-side">
-          <span>SOFTWARE ENGINEER</span>
+          <span>SOFTWARE ENGINEERING</span>
+          <span>AI &amp; AUTOMATION</span>
+          <span>DATA ANALYTICS</span>
+          <span>CLOUD COMPUTING</span>
           <span>VR / XR</span>
-          <span>CLOUD</span>
-          <span>UI / UX</span>
         </div>
 
         <a href="#about" className="scroll-indicator">
@@ -171,12 +172,11 @@ function App() {
           <div className="about-content">
             <p className="about-summary">
               Software Engineering graduate from KFUPM with hands-on
-              experience in full-stack development, cloud computing,
-              and VR development. Skilled in Python, Java, JavaScript,
-              Node.js, and Unity (C#), with practical experience in
-              RESTful APIs, databases, cloud deployment, and interactive
-              VR applications. Strong understanding of the Software
-              Development Life Cycle (SDLC).
+              experience in software development, artificial intelligence,
+              data analytics, cloud computing, and immersive technologies.
+              Skilled in building applications, integrating AI solutions,
+              automating workflows, developing interactive dashboards,
+              and translating business requirements into technical solutions.
             </p>
 
             <div className="education-card">
@@ -270,15 +270,15 @@ function App() {
           </div>
 
           <p className="section-intro">
-            Hands-on experience building immersive software
-            and turning ideas into interactive digital experiences.
+            Hands-on experience in software development, AI integration,
+            workflow automation, and immersive technologies.
           </p>
         </div>
 
         <article className="experience-card">
           <div className="experience-top">
             <span className="big-index">01</span>
-            <span className="micro-text">JUN — AUG 2025</span>
+            <span className="micro-text">JUN 2025 — PRESENT</span>
           </div>
 
           <div className="experience-main">
@@ -296,14 +296,13 @@ function App() {
               <p className="micro-label">ROLE</p>
 
               <h4>
-                Software Engineering Intern
+                Software Engineer
               </h4>
 
               <p className="body-copy">
-                Developed immersive virtual reality experiences using
-                Unity and Meta Quest, transforming architectural assets
-                into interactive environments with realistic lighting,
-                navigation, customization, and XR interactions.
+                Started as a Software Engineering Intern developing VR
+                applications, then contributed to software development,
+                AI integration, and workflow automation for the Visit platform.
               </p>
 
               <div className="detail-list">
@@ -341,12 +340,35 @@ function App() {
                 </div>
               </div>
 
+              
+              <div className="detail-list">
+                <div>
+                  <span>05</span>
+                  <p>Developed AI-powered workflows for content discovery,
+                    data processing, and validation within Visit.</p>
+                </div>
+                <div>
+                  <span>06</span>
+                  <p>Integrated external APIs and automated repetitive
+                    content management tasks.</p>
+                </div>
+                <div>
+                  <span>07</span>
+                  <p>Contributed to Flutter application development,
+                    interactive maps, and software improvements.</p>
+                </div>
+              </div>
+
               <div className="tag-list">
                 <span>UNITY</span>
                 <span>C#</span>
                 <span>VR / XR</span>
                 <span>META QUEST 3</span>
                 <span>XR TOOLKIT</span>
+                <span>ARTIFICIAL INTELLIGENCE</span>
+                <span>AUTOMATION</span>
+                <span>FLUTTER</span>
+                <span>REST APIs</span>
               </div>
             </div>
           </div>
@@ -772,7 +794,7 @@ function App() {
             <span className="big-index">03</span>
 
             <div className="project-meta">
-              <span>WEB DEVELOPMENT</span>
+              <span>FULL-STACK DEVELOPMENT</span>
               <span>2025</span>
             </div>
           </div>
@@ -781,7 +803,7 @@ function App() {
             <div className="project-content">
               <div className="project-title-row">
                 <p className="micro-label">
-                  WEB DEVELOPMENT
+                  FULL-STACK DEVELOPMENT
                 </p>
 
                 <span className="project-badge">
@@ -789,18 +811,24 @@ function App() {
                 </span>
               </div>
 
-              <h3>Summrah.</h3>
+              <h3>Samra.</h3>
 
               <p className="project-description">
-                A web platform centered around oral heritage
-                and storytelling, featuring authentication,
-                stories, feedback, and an interactive map.
+                A full-stack web platform dedicated to preserving Saudi
+                oral heritage through digital storytelling, regional
+                libraries, interactive maps, creator dashboards,
+                user authentication, and community engagement.
               </p>
 
               <div className="tag-list project-tags">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JAVASCRIPT</span>
+                <span>NODE.JS</span>
+                <span>EXPRESS.JS</span>
+                <span>MONGODB ATLAS</span>
+                <span>MONGOOSE</span>
+                <span>REST APIs</span>
                 <span>FIGMA</span>
                 <span>UI / UX</span>
               </div>
@@ -827,7 +855,7 @@ function App() {
 
                 <div className="browser-content">
                   <div className="summrah-nav">
-                    <strong>SUMMRAH</strong>
+                    <strong>SAMRA</strong>
 
                     <div>
                       <span>Stories</span>
@@ -877,7 +905,7 @@ function App() {
 
                 <div>
                   <span>TYPE</span>
-                  <strong>Web Platform</strong>
+                  <strong>Full-Stack</strong>
                 </div>
 
                 <div>
@@ -890,7 +918,15 @@ function App() {
 
           <div className="project-footer">
             <span>3RD PLACE — COMPUTING PROJECTS EXPO</span>
-            <span>WEB · UI/UX · STORYTELLING</span>
+            <div className="project-actions">
+              <a
+                href="https://github.com/sadeemfahd/Samra"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                VIEW ON GITHUB ↗
+              </a>
+            </div>
           </div>
         </article>
 
@@ -924,15 +960,24 @@ function App() {
               </h3>
 
               <p className="project-description">
-                A data analytics and machine learning project
-                exploring lifestyle and sleep-related data through
-                preprocessing, visualization, classification models,
-                and model evaluation.
+                Developed and evaluated four machine learning
+                classification models to predict sleep disorders
+                using health and lifestyle data. Applied data cleaning,
+                exploratory data analysis, feature preprocessing,
+                and model evaluation, achieving 91.15% accuracy
+                with the Decision Tree Classifier.
               </p>
 
               <div className="tag-list project-tags">
                 <span>PYTHON</span>
+                <span>PANDAS</span>
+                <span>NUMPY</span>
+                <span>SCIKIT-LEARN</span>
+                <span>MATPLOTLIB</span>
+                <span>SEABORN</span>
                 <span>DECISION TREE</span>
+                <span>RANDOM FOREST</span>
+                <span>NAIVE BAYES</span>
                 <span>MACHINE LEARNING</span>
                 <span>DATA ANALYTICS</span>
                 <span>JUPYTER</span>
@@ -958,7 +1003,7 @@ function App() {
 
                 <div className="ml-chart-panel">
                   <div className="chart-header">
-                    <span>MODEL COMPARISON</span>
+                    <span>CLASSIFICATION MODELS</span>
                     <span>ACCURACY</span>
                   </div>
 
@@ -973,25 +1018,25 @@ function App() {
                   <div className="bar-row">
                     <span>RF</span>
                     <div>
-                      <i style={{ width: '82%' }} />
+                      <i style={{ width: '0%' }} />
                     </div>
-                    <strong>—</strong>
+                    <strong>N/A</strong>
                   </div>
 
                   <div className="bar-row">
                     <span>GNB</span>
                     <div>
-                      <i style={{ width: '70%' }} />
+                      <i style={{ width: '0%' }} />
                     </div>
-                    <strong>—</strong>
+                    <strong>N/A</strong>
                   </div>
 
                   <div className="bar-row">
                     <span>CNB</span>
                     <div>
-                      <i style={{ width: '62%' }} />
+                      <i style={{ width: '0%' }} />
                     </div>
-                    <strong>—</strong>
+                    <strong>N/A</strong>
                   </div>
                 </div>
 
@@ -1678,6 +1723,8 @@ function App() {
               <span>Python</span>
               <span>Java</span>
               <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>SQL</span>
               <span>C#</span>
               <span>Dart</span>
             </div>
@@ -1697,6 +1744,7 @@ function App() {
 
             <div className="skill-list">
               <span>React</span>
+              <span>Next.js</span>
               <span>Node.js</span>
               <span>Express</span>
               <span>REST APIs</span>
@@ -1740,6 +1788,7 @@ function App() {
               <span>Docker</span>
               <span>Terraform</span>
               <span>CI/CD</span>
+              <span>GitHub Actions</span>
             </div>
           </article>
 
@@ -1795,6 +1844,9 @@ function App() {
             <div className="skill-list">
               <span>Power BI</span>
               <span>Tableau</span>
+              <span>Excel</span>
+              <span>Power Query</span>
+              <span>Pandas</span>
               <span>Data Visualization</span>
               <span>Business Intelligence</span>
               <span>Dashboard Development</span>
@@ -1802,7 +1854,31 @@ function App() {
             </div>
           </article>
 
-        </div>
+        
+          <article className="skill-card">
+            <div className="skill-top">
+              <span>08</span>
+              <small>AI</small>
+            </div>
+
+            <h3>
+              AI &amp;
+              <br />
+              Automation
+            </h3>
+
+            <div className="skill-list">
+              <span>Generative AI</span>
+              <span>LLMs</span>
+              <span>Gemini API</span>
+              <span>Prompt Engineering</span>
+              <span>Machine Learning</span>
+              <span>Workflow Automation</span>
+              <span>AI Integration</span>
+            </div>
+          </article>
+
+</div>
 
         <div className="marquee skills-marquee">
           <div className="marquee-track">
@@ -1885,11 +1961,11 @@ function App() {
 
               <p>
                 Awarded 3rd place in SWE 363 at the KFUPM
-                Computing Projects Expo for Summrah.
+                Computing Projects Expo for Samra.
               </p>
 
               <div className="tag-list">
-                <span>SUMMRAH</span>
+                <span>SAMRA</span>
                 <span>WEB DEVELOPMENT</span>
                 <span>3RD PLACE</span>
               </div>
@@ -1898,7 +1974,7 @@ function App() {
                 href="#summrah-project"
                 className="achievement-link"
               >
-                VIEW SUMMRAH PROJECT
+                VIEW SAMRA PROJECT
                 <span>↗</span>
               </a>
             </div>
